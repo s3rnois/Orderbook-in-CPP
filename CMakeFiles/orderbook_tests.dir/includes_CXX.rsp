@@ -1,0 +1,1 @@
+-I"D:/CPP Orderbook/orderbook/include" -isystem "D:/CPP Orderbook/orderbook/build/_deps/googletest-src/googletest/include" -isystem "D:/CPP Orderbook/orderbook/build/_deps/googletest-src/googletest"

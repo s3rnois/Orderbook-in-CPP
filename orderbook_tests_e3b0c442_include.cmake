@@ -1,0 +1,5 @@
+if(EXISTS "D:/CPP Orderbook/orderbook/build/orderbook_tests_e3b0c442_tests.cmake")
+  include("D:/CPP Orderbook/orderbook/build/orderbook_tests_e3b0c442_tests.cmake")
+else()
+  add_test(orderbook_tests_NOT_BUILT orderbook_tests_NOT_BUILT)
+endif()
